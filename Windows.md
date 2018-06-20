@@ -13,3 +13,17 @@
 10. Open a new terminal or `source ~/.bashrc`
 11. `nvm install node`
 12. `nvm alias default node`
+
+todo:
+ - Version control vscode config + plugins
+ - Merge bash_profiles with OS conditionals, OR generate from template
+ - Figure out list of packages to apt install all at once
+ - Figure out list of packages to choco install all at once (chrome, blender, unity, vscode, audacity(+ffmpeg), vlc, inkscape, battle.net, minecraft, steam, obs)
+ - Virtualenv python config
+ - pip packages
+ - Docker config (including non-root)
+ - Any npm global packages?
+ - Configure gcloud chain
+ - Make chocolatey wrapper for terminus
+ - Version control terminus config
+ - Ansible-ify this process + script to install python and initialize the ansible process
