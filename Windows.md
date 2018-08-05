@@ -58,11 +58,9 @@ git config --global user.name "John Ward" \
 ; git config --global user.email "john@itsjohnward.com" \
 ; mkdir ~/.ssh && cd ~/.ssh \
 ; ssh-keygen -t rsa -b 4096 -C "john@itsjohnward.com"
-
-eval "$(ssh-agent -s)" \
-; ssh-add ~/.ssh/github
 ```
-* copy github.pub to https://github.com/settings/keys
+
+* copy id_rsa.pub to https://github.com/settings/keys
 * Install nvm (https://github.com/creationix/nvm#usage)
 * Open a new terminal or `source ~/.bashrc`
 * `nvm install node`
