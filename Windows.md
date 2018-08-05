@@ -6,9 +6,9 @@
     * Shell: wsl bash on windows
     * Colorscheme 'chalkboard'
     * Skinny cursor
-6. Disable terminal beeps (https://stackoverflow.com/questions/36724209/disable-beep-of-linux-bash-on-windows-10)
+6. Disable terminal beeps (https://stackoverflow.com/questions/36724209/disable-beep-of-linux-bash-on-windows-10) by doing `echo "set bell-style visible" >> ~/.inputrc` and restarting terminal
 7. Get rid of folder highlighting (add `export LS_COLORS="ow=01;36;40"` to ~/.bashrc and run `source ~/.bashrc`)
-8. `sudo apt-get update && sudo apt-get upgrade`
+8. `sudo apt update && sudo apt upgrade && sudo apt autoremove`
 9. Install nvm (https://github.com/creationix/nvm#usage)
 10. Open a new terminal or `source ~/.bashrc`
 11. `nvm install node`
